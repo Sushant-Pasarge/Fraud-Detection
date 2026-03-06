@@ -1,0 +1,12 @@
+﻿streamlit
+pandas
+numpy
+scikit-learn
+joblib
+twilio>=9.0.0
+shap
+matplotlib
+seaborn
+python-dotenv
+pytest
+plotly

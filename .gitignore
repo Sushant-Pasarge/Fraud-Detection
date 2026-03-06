@@ -1,0 +1,26 @@
+# Credentials and secrets
+config.ini
+.streamlit/secrets.toml
+
+# Model files
+*.jb
+
+# Data files
+*.csv
+*.parquet
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
